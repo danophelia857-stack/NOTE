@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <data-extraction-rules>
+        <cloud-backup>
+            <exclude domain="sharedpref" path="."/>
+            <exclude domain="database" path="notes_db"/>
+        </cloud-backup>
+        <device-transfer>
+            <include domain="file" path="."/>
+            <include domain="database" path="notes_db"/>
+        </device-transfer>
+    </data-extraction-rules>
+</resources>

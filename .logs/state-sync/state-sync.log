@@ -1,0 +1,27 @@
+{"time":"2025-12-18T20:15:14.415659449-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.2.31","sandbox_id":"ikgo2abhdqqvx3i3sd2xj"}
+{"time":"2025-12-18T20:15:14.415758652-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-12-18T20:15:14.415766326-05:00","level":"INFO","msg":"State sync service starting","log_file":"/home/ubuntu/.logs/state-sync/state-sync.log"}
+{"time":"2025-12-18T20:15:14.415971857-05:00","level":"INFO","msg":"Starting state sync service"}
+{"time":"2025-12-18T20:15:14.415992179-05:00","level":"INFO","msg":"Pulling initial state from S3"}
+{"time":"2025-12-18T20:15:14.416005142-05:00","level":"INFO","msg":"Pull not allowed currently, will retry when config changes"}
+{"time":"2025-12-18T20:15:14.416009842-05:00","level":"INFO","msg":"Connecting to browser","port":"9222"}
+{"time":"2025-12-18T20:15:14.426794199-05:00","level":"INFO","msg":"Found chrome://newtab/ to reuse","target_id":"C361182DD44FC5ECA8A25C5233D02B90"}
+{"time":"2025-12-18T20:15:14.426846852-05:00","level":"INFO","msg":"Reusing existing target for cookie sync","target_id":"C361182DD44FC5ECA8A25C5233D02B90"}
+{"time":"2025-12-18T20:15:14.426857167-05:00","level":"INFO","msg":"Successfully connected to browser"}
+{"time":"2025-12-18T20:15:14.42686121-05:00","level":"INFO","msg":"Syncing state to browser"}
+{"time":"2025-12-18T20:15:14.426865071-05:00","level":"INFO","msg":"Syncing cookies to browser","cookie_count":0}
+{"time":"2025-12-18T20:15:14.449947535-05:00","level":"INFO","msg":"Successfully synced cookies to browser"}
+{"time":"2025-12-18T20:15:14.449968501-05:00","level":"INFO","msg":"Successfully synced state to browser"}
+{"time":"2025-12-18T20:15:14.44997248-05:00","level":"INFO","msg":"Setting up state watchers"}
+{"time":"2025-12-18T20:15:14.449978136-05:00","level":"INFO","msg":"Starting CDP watcher"}
+{"time":"2025-12-18T20:15:14.460619762-05:00","level":"INFO","msg":"Created hidden monitoring target","target_id":"7A90065E5D2049E564F83F13BAA4C004"}
+{"time":"2025-12-18T20:15:14.460712211-05:00","level":"INFO","msg":"Using hidden target for monitoring (should not be visible)"}
+{"time":"2025-12-18T20:15:14.460720666-05:00","level":"INFO","msg":"State watchers setup complete"}
+{"time":"2025-12-18T20:15:14.46072479-05:00","level":"INFO","msg":"Waiting for browser to stabilize after cookie sync","delay":5000000000}
+{"time":"2025-12-18T20:15:14.460744925-05:00","level":"INFO","msg":"Starting target monitoring"}
+{"time":"2025-12-18T20:15:14.494978352-05:00","level":"INFO","msg":"Handling target","target_id":"C361182DD44FC5ECA8A25C5233D02B90","url":"chrome://newtab/"}
+{"time":"2025-12-18T20:15:19.461738562-05:00","level":"INFO","msg":"Starting cookie polling","interval":1000000000}
+{"time":"2025-12-18T20:15:19.461702079-05:00","level":"INFO","msg":"Browser stabilization complete, cookie polling started with current state as baseline"}
+{"time":"2025-12-18T20:15:19.461878581-05:00","level":"INFO","msg":"Wrote sync ready marker","path":"/home/ubuntu/.config/state-sync/.sync-ready"}
+{"time":"2025-12-18T20:15:19.461885875-05:00","level":"INFO","msg":"State sync service started successfully"}
+{"time":"2025-12-18T20:15:19.462004335-05:00","level":"INFO","msg":"Started watching config file","path":"/home/ubuntu/.config/state-sync/state-sync-config.yaml"}
